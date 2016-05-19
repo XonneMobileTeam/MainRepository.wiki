@@ -7,8 +7,10 @@
 * [Mupdf](https://github.com/ccxvii/mupdf)
 * [Android Async HTTP Client (loopj)](https://github.com/loopj/android-async-http)
 * [Sugar ORM](https://github.com/satyan/sugar)
+* [GSON Java Object to JSONObject and vice versa](https://github.com/google/gson)
 
 ## Tutorial examples:
+* [http://www.studytrails.com/java/json/java-google-json-parse-json-to-java.jsp](http://www.studytrails.com/java/json/java-google-json-parse-json-to-java.jsp)
 
 ## Utility resources:
 * https://android-arsenal.com/
