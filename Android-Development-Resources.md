@@ -10,7 +10,7 @@
 * [GSON Java Object to JSONObject and vice versa](https://github.com/google/gson)
 
 ## Tutorial examples:
-* [http://www.studytrails.com/java/json/java-google-json-parse-json-to-java.jsp](http://www.studytrails.com/java/json/java-google-json-parse-json-to-java.jsp)
+* [GSON library example](http://www.studytrails.com/java/json/java-google-json-parse-json-to-java.jsp)
 
 ## Utility resources:
 * https://android-arsenal.com/
