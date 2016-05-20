@@ -14,3 +14,4 @@
 
 ## Utility resources:
 * https://android-arsenal.com/
+* [Supported devices Google Play](https://support.google.com/googleplay/answer/1727131?hl=en-GB)
