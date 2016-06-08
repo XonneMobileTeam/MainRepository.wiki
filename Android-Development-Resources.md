@@ -11,6 +11,7 @@
 
 ## Tutorial examples:
 * [GSON library example](http://www.studytrails.com/java/json/java-google-json-parse-json-to-java.jsp)
+* [Custom Font Attributes](https://github.com/XonneMobileTeam/CustomFontAttributes)
 
 ## Utility resources:
 * https://android-arsenal.com/
