@@ -12,3 +12,4 @@
 * [https://git-scm.com/docs/gittutorial](https://git-scm.com/docs/gittutorial)
 
 ## Xonne guidlines Git
+* [Guidlines ](https://github.com/XonneMobileTeam/MainRepository/wiki/Xonne-Git-guidlines)
