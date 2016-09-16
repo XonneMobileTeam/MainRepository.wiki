@@ -1,5 +1,3 @@
-# Xonne Git guidlines
-
 ## Gestione BRANCH:
 * Branch "master" - usato solo per sorgenti del software in produzione
 * Branch "develop_xxx" - nomenclatura per rami di sviluppo
