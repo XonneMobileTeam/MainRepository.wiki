@@ -11,5 +11,5 @@
 * [http://rogerdudler.github.io/git-guide/](http://rogerdudler.github.io/git-guide/)
 * [https://git-scm.com/docs/gittutorial](https://git-scm.com/docs/gittutorial)
 
-## Xonne guidlines Git
-* [Guidelines ](https://github.com/XonneMobileTeam/MainRepository/wiki/Xonne-Git-guidlines)
+## Xonne guidelines Git
+* [Guidelines](https://github.com/XonneMobileTeam/MainRepository/wiki/Xonne-Git-guidlines)
