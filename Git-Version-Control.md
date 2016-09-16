@@ -1,0 +1,1 @@
+* [Guidelines](https://github.com/XonneMobileTeam/MainRepository/wiki/Xonne-Git-guidelines)
