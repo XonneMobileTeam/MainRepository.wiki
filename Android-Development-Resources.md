@@ -8,6 +8,7 @@
 * [Android Async HTTP Client (loopj)](https://github.com/loopj/android-async-http)
 * [Sugar ORM](https://github.com/satyan/sugar)
 * [GSON Java Object to JSONObject and vice versa](https://github.com/google/gson)
+* [Dexter runtime permissioni ](https://github.com/Karumi/Dexter)
 
 ## Tutorial examples:
 * [GSON library example](http://www.studytrails.com/java/json/java-google-json-parse-json-to-java.jsp)
