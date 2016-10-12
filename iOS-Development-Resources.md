@@ -12,7 +12,8 @@
 * [CocaPods](http://blog.cocoapods.org/)
 * [Carthage](https://github.com/Carthage/Carthage)
 * [Swift Package Manager](https://github.com/apple/swift-package-manager)
-* [http://alcatraz.io/](http://alcatraz.io/)
+* [XCode plugin manager](http://alcatraz.io/)
+* [PDF Reader](https://github.com/vfr/Reader)
 
 ## Tools
 * [http://revealapp.com/](http://revealapp.com/)
