@@ -10,3 +10,5 @@ _Ogni volta che passiamo in produzione (pubblicazione), mergiamo il ramo relativ
 * deploy alpha (es. "release_alpha_vxxxx_bxxx")
 * deploy beta (es. "release_beta_vxxxx_bxxx")
 * deploy produzione (es. "release_prod_vxxxx_bxxx")
+
+Manteniamo "vivi" solo i rami che vogliamo manuntenere nel tempo, tutti gli altri rami temporanei o creati per i singoli interventi e attività possiamo mantenerli in locale ma andranno rimossi dal repository remoto.
