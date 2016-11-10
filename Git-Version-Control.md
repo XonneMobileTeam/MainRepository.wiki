@@ -12,4 +12,4 @@
 * [https://git-scm.com/docs/gittutorial](https://git-scm.com/docs/gittutorial)
 
 ## Xonne guidelines Git
-* [Xonne Guidelines](https://github.com/XonneMobileTeam/MainRepository/wiki/Xonne-Git-guidelines)
+* [Xonne Git Guidelines](https://github.com/XonneMobileTeam/MainRepository/wiki/Xonne-Git-guidelines)
