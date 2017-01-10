@@ -4,7 +4,7 @@
 ## Tutorial examples:
 
 ## Libraries Repo
-* [JSON to Object mapper](https://github.com/Hearst-DD/ObjectMapper)
+* [JSON to Object mapper (https://github.com/Hearst-DD/ObjectMapper)](https://github.com/Hearst-DD/ObjectMapper)
 
 ## XCode plugins
 * [https://github.com/questbeat/Lin](https://github.com/questbeat/Lin)
