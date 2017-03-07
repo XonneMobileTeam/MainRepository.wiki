@@ -4,7 +4,9 @@
 ## Tutorial examples:
 
 ## Libraries Repo
-* [JSON to Object mapper (https://github.com/Hearst-DD/ObjectMapper)](https://github.com/Hearst-DD/ObjectMapper)
+* [ObjectMapper - JSON to Object mapper](https://github.com/Hearst-DD/ObjectMapper)
+* [AlamoFire - Networking](https://github.com/Alamofire/Alamofire)
+* [PromiseKit - Asynchronous events programming](http://promisekit.org)
 
 ## XCode plugins
 * [https://github.com/questbeat/Lin](https://github.com/questbeat/Lin)
@@ -16,7 +18,8 @@
 * [Carthage](https://github.com/Carthage/Carthage)
 * [Swift Package Manager](https://github.com/apple/swift-package-manager)
 * [XCode plugin manager](http://alcatraz.io/)
-* [PDF Reader](https://github.com/vfr/Reader)
+* [Origami Studio](http://origami.design/)
+* [SimMagnifier](http://microedition.biz/simMagnifier)
 
 ## Tools
 * [http://revealapp.com/](http://revealapp.com/)
