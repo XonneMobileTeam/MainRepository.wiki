@@ -9,6 +9,11 @@
 * [Sugar ORM](https://github.com/satyan/sugar)
 * [GSON Java Object to JSONObject and vice versa](https://github.com/google/gson)
 * [Dexter runtime permissioni ](https://github.com/Karumi/Dexter)
+### To be evaluated:
+* [Alerter](https://github.com/Tapadoo/Alerter)
+* [Toasty](https://github.com/GrenderG/Toasty)
+* [Snacky](https://github.com/matecode/Snacky)
+
 
 ## Tutorial examples:
 * [GSON library example](http://www.studytrails.com/java/json/java-google-json-parse-json-to-java.jsp)
